@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Technical plate: one bench, the apparatus of a volumetric titration">
+  <title>One bench — the apparatus of a volumetric titration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#141110"/>
+      <stop offset="1" stop-color="#0b0a09"/>
+    </linearGradient>
+    <pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#f4e9d3" fill-opacity="0.10"/>
+    </pattern>
+    <pattern id="half" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#ecb75c"/>
+    </pattern>
+    <radialGradient id="halfFade" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="halfMask"><circle cx="150" cy="270" r="120" fill="url(#halfFade)"/></mask>
+  </defs>
+
+  <rect width="1200" height="470" fill="url(#bg)"/>
+  <rect width="1200" height="470" fill="url(#d)"/>
+  <circle cx="150" cy="270" r="120" fill="url(#half)" mask="url(#halfMask)" opacity="0.6"/>
+
+  <!-- bench -->
+  <g stroke="#f4e9d3" stroke-opacity="0.9" fill="none">
+    <path d="M60 352h1080" stroke-width="3"/>
+    <path d="M60 364h1080" stroke-width="1.2" stroke-opacity="0.4"/>
+    <path d="M120 364v70M1104 364v70" stroke-width="2" stroke-opacity="0.55"/>
+  </g>
+
+  <!-- stand + burette -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.92">
+    <path d="M338 116v240"/>
+    <path d="M290 350h96" stroke-width="3"/>
+    <path d="M302 358h72" stroke-opacity="0.4"/>
+    <path d="M338 176h-48"/>
+    <path d="M338 188h-48"/>
+    <path d="M266 120h24v8"/>
+    <path d="M266 120v170h24V128"/>
+    <path d="M290 290v12"/>
+    <circle cx="278" cy="314" r="9"/>
+    <path d="M273 323l5 22 5-22"/>
+  </g>
+  <g stroke="#f4e9d3" stroke-opacity="0.5" stroke-width="1">
+    <path d="M268 138h8"/><path d="M268 152h12"/><path d="M268 166h8"/>
+    <path d="M268 180h12"/><path d="M268 194h8"/><path d="M268 208h12"/>
+    <path d="M268 222h8"/><path d="M268 236h12"/><path d="M268 250h8"/>
+  </g>
+  <rect x="267" y="216" width="22" height="70" fill="#ecb75c" fill-opacity="0.24"/>
+  <path d="M267 216h22" stroke="#ecb75c" stroke-width="2"/>
+
+  <!-- flask under burette -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
+    <path d="M270 344h16v16l30 62a11 11 0 0 1-10 15h-56a11 11 0 0 1-10-15l30-62z"/>
+    <path d="M244 404h68l10 30a8 8 0 0 1-8 11h-72a8 8 0 0 1-8-11z" fill="#ecb75c" fill-opacity="0.18"/>
+    <path d="M236 414c12-6 26-5 40 1s28 6 42 0" stroke="#ecb75c" stroke-width="2"/>
+  </g>
+
+  <!-- beaker -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
+    <path d="M520 244v96a10 10 0 0 0 10 10h86a10 10 0 0 0 10-10v-96"/>
+    <path d="M514 244h124"/>
+    <path d="M518 248l-10 16"/>
+  </g>
+  <g stroke="#f4e9d3" stroke-opacity="0.5" stroke-width="1">
+    <path d="M520 276h14"/><path d="M520 294h14"/><path d="M520 312h14"/>
+  </g>
+  <path d="M521 306h104v34a10 10 0 0 1-10 10h-84a10 10 0 0 1-10-10z" fill="#2c5b5f" fill-opacity="0.45"/>
+
+  <!-- test tube rack -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
+    <path d="M716 318h150v34H716z"/>
+    <path d="M730 318v-64M762 318v-64M794 318v-64M826 318v-64"/>
+  </g>
+  <g fill="#f4e9d3" fill-opacity="0.08" stroke="#f4e9d3" stroke-width="1.8">
+    <path d="M723 262h14v46a7 7 0 0 1-14 0z"/>
+    <path d="M755 262h14v46a7 7 0 0 1-14 0z"/>
+    <path d="M787 262h14v46a7 7 0 0 1-14 0z"/>
+    <path d="M819 262h14v46a7 7 0 0 1-14 0z"/>
+  </g>
+  <g fill="#a3231c" fill-opacity="0.5">
+    <rect x="724" y="292" width="12" height="14"/><rect x="756" y="292" width="12" height="14"/>
+    <rect x="788" y="292" width="12" height="14"/><rect x="820" y="292" width="12" height="14"/>
+  </g>
+
+  <!-- wash bottle -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
+    <path d="M928 352v-58a12 12 0 0 1 12-12h30a12 12 0 0 1 12 12v58"/>
+    <path d="M928 352h54"/>
+    <path d="M970 282l22-26h18"/>
+    <path d="M1000 256l14-10"/>
+  </g>
+  <path d="M930 320h50v32h-50z" fill="#2c5b5f" fill-opacity="0.4"/>
+
+  <!-- pipette, lying -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.9">
+    <path d="M1046 344l-46-82"/>
+    <path d="M1052 348l-46-82"/>
+    <path d="M1006 266l-8-14"/>
+  </g>
+  <circle cx="1054" cy="352" r="9" fill="#a3231c" fill-opacity="0.6" stroke="#f4e9d3" stroke-width="1.6"/>
+
+  <!-- dotted leaders + labels -->
+  <g stroke="#ecb75c" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="1 6" stroke-linecap="round">
+    <path d="M292 300l-96 46"/>
+    <path d="M290 402l-88 56"/>
+    <path d="M578 300l96-76"/>
+    <path d="M790 240l-20-58"/>
+    <path d="M966 244l78-70"/>
+  </g>
+  <g fill="#b9a68c" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" letter-spacing="2.4">
+    <text x="188" y="340" text-anchor="end">BURETTE</text>
+    <text x="188" y="468" text-anchor="end">CONICAL FLASK</text>
+    <text x="682" y="218">BEAKER</text>
+    <text x="766" y="172">TUBES</text>
+    <text x="1052" y="166">WASH BOTTLE</text>
+  </g>
+
+  <!-- plate caption -->
+  <g fill="#8d7f6a" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" letter-spacing="3">
+    <text x="60" y="56">PLATE I — ONE BENCH</text>
+    <text x="1140" y="56" text-anchor="end">FIG. 9</text>
+  </g>
+  <path d="M60 72h1080" stroke="#f4e9d3" stroke-opacity="0.18"/>
+</svg>
