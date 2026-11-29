@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Technical plate: one bench, the apparatus of a volumetric titration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Technical plate: one bench, the apparatus of a volumetric titration">
   <title>One bench — the apparatus of a volumetric titration</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
@@ -12,115 +12,128 @@
       <circle cx="4" cy="4" r="2" fill="#ecb75c"/>
     </pattern>
     <radialGradient id="halfFade" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0.45" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="0.4" stop-color="#fff" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </radialGradient>
-    <mask id="halfMask"><circle cx="150" cy="270" r="120" fill="url(#halfFade)"/></mask>
+    <mask id="halfMask"><circle cx="1030" cy="196" r="86" fill="url(#halfFade)"/></mask>
   </defs>
 
-  <rect width="1200" height="470" fill="url(#bg)"/>
-  <rect width="1200" height="470" fill="url(#d)"/>
-  <circle cx="150" cy="270" r="120" fill="url(#half)" mask="url(#halfMask)" opacity="0.6"/>
+  <rect width="1200" height="480" fill="url(#bg)"/>
+  <rect width="1200" height="480" fill="url(#d)"/>
+  <circle cx="1030" cy="196" r="86" fill="url(#half)" mask="url(#halfMask)" opacity="0.6"/>
 
   <!-- bench -->
-  <g stroke="#f4e9d3" stroke-opacity="0.9" fill="none">
-    <path d="M60 352h1080" stroke-width="3"/>
-    <path d="M60 364h1080" stroke-width="1.2" stroke-opacity="0.4"/>
-    <path d="M120 364v70M1104 364v70" stroke-width="2" stroke-opacity="0.55"/>
+  <g stroke="#f4e9d3" fill="none">
+    <path d="M60 402h1080" stroke-width="3" stroke-opacity="0.9"/>
+    <path d="M60 412h1080" stroke-width="1.2" stroke-opacity="0.38"/>
+    <path d="M130 412v52M1070 412v52" stroke-width="2" stroke-opacity="0.5"/>
   </g>
 
-  <!-- stand + burette -->
+  <!-- burette stand -->
   <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.92">
-    <path d="M338 116v240"/>
-    <path d="M290 350h96" stroke-width="3"/>
-    <path d="M302 358h72" stroke-opacity="0.4"/>
-    <path d="M338 176h-48"/>
-    <path d="M338 188h-48"/>
-    <path d="M266 120h24v8"/>
-    <path d="M266 120v170h24V128"/>
-    <path d="M290 290v12"/>
-    <circle cx="278" cy="314" r="9"/>
-    <path d="M273 323l5 22 5-22"/>
+    <path d="M384 122v280"/>
+    <path d="M250 392h140" stroke-width="3"/>
+    <path d="M262 399h116" stroke-opacity="0.4"/>
+    <path d="M384 196h-104"/>
+    <path d="M384 208h-104"/>
+    <path d="M358 192v20" stroke-width="2.5"/>
+  </g>
+
+  <!-- burette -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94">
+    <path d="M254 110h32"/>
+    <path d="M258 110v176h22V110"/>
+    <path d="M264 286v8"/>
+    <path d="M274 286v8"/>
+    <circle cx="269" cy="302" r="9"/>
+    <path d="M278 302h13"/>
+    <path d="M264 312l5 22 5-22"/>
   </g>
   <g stroke="#f4e9d3" stroke-opacity="0.5" stroke-width="1">
-    <path d="M268 138h8"/><path d="M268 152h12"/><path d="M268 166h8"/>
-    <path d="M268 180h12"/><path d="M268 194h8"/><path d="M268 208h12"/>
-    <path d="M268 222h8"/><path d="M268 236h12"/><path d="M268 250h8"/>
+    <path d="M260 130h8"/><path d="M260 142h12"/><path d="M260 154h8"/>
+    <path d="M260 166h12"/><path d="M260 178h8"/><path d="M260 190h12"/>
+    <path d="M260 202h8"/><path d="M260 214h12"/><path d="M260 226h8"/>
+    <path d="M260 238h12"/><path d="M260 250h8"/><path d="M260 262h12"/>
   </g>
-  <rect x="267" y="216" width="22" height="70" fill="#ecb75c" fill-opacity="0.24"/>
-  <path d="M267 216h22" stroke="#ecb75c" stroke-width="2"/>
+  <rect x="259" y="204" width="20" height="82" fill="#ecb75c" fill-opacity="0.22"/>
+  <path d="M259 204h20" stroke="#ecb75c" stroke-width="2"/>
 
-  <!-- flask under burette -->
-  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M270 344h16v16l30 62a11 11 0 0 1-10 15h-56a11 11 0 0 1-10-15l30-62z"/>
-    <path d="M244 404h68l10 30a8 8 0 0 1-8 11h-72a8 8 0 0 1-8-11z" fill="#ecb75c" fill-opacity="0.18"/>
-    <path d="M236 414c12-6 26-5 40 1s28 6 42 0" stroke="#ecb75c" stroke-width="2"/>
+  <!-- conical flask -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round" stroke-opacity="0.95">
+    <path d="M261 346h16v12"/>
+    <path d="M261 358l-36 32a8 8 0 0 0 5 12h78a8 8 0 0 0 5-12l-36-32"/>
   </g>
+  <path d="M232 402v-8l8-14h58l8 14v8z" fill="#ecb75c" fill-opacity="0.18"/>
+  <path d="M234 392c12-5 24-5 36 0s22 4 36 0" fill="none" stroke="#ecb75c" stroke-width="2" stroke-opacity="0.85"/>
 
   <!-- beaker -->
-  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M520 244v96a10 10 0 0 0 10 10h86a10 10 0 0 0 10-10v-96"/>
-    <path d="M514 244h124"/>
-    <path d="M518 248l-10 16"/>
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round" stroke-opacity="0.95">
+    <path d="M392 330v64a8 8 0 0 0 8 8h80a8 8 0 0 0 8-8v-64"/>
+    <path d="M386 330h108"/>
+    <path d="M390 334l-10 10"/>
   </g>
-  <g stroke="#f4e9d3" stroke-opacity="0.5" stroke-width="1">
-    <path d="M520 276h14"/><path d="M520 294h14"/><path d="M520 312h14"/>
+  <g stroke="#f4e9d3" stroke-opacity="0.45" stroke-width="1">
+    <path d="M394 354h11"/><path d="M394 366h11"/>
   </g>
-  <path d="M521 306h104v34a10 10 0 0 1-10 10h-84a10 10 0 0 1-10-10z" fill="#2c5b5f" fill-opacity="0.45"/>
+  <path d="M393 368h94v26a8 8 0 0 1-8 8h-78a8 8 0 0 1-8-8z" fill="#2c5b5f" fill-opacity="0.45"/>
 
   <!-- test tube rack -->
-  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M716 318h150v34H716z"/>
-    <path d="M730 318v-64M762 318v-64M794 318v-64M826 318v-64"/>
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round" stroke-opacity="0.95">
+    <path d="M540 384h140v18H540z"/>
+    <path d="M552 402h116" stroke-opacity="0.5"/>
   </g>
-  <g fill="#f4e9d3" fill-opacity="0.08" stroke="#f4e9d3" stroke-width="1.8">
-    <path d="M723 262h14v46a7 7 0 0 1-14 0z"/>
-    <path d="M755 262h14v46a7 7 0 0 1-14 0z"/>
-    <path d="M787 262h14v46a7 7 0 0 1-14 0z"/>
-    <path d="M819 262h14v46a7 7 0 0 1-14 0z"/>
+  <g fill="#f4e9d3" fill-opacity="0.07" stroke="#f4e9d3" stroke-width="1.8" stroke-opacity="0.9">
+    <path d="M548 316h16v60a8 8 0 0 1-16 0z"/>
+    <path d="M580 316h16v60a8 8 0 0 1-16 0z"/>
+    <path d="M612 316h16v60a8 8 0 0 1-16 0z"/>
+    <path d="M644 316h16v60a8 8 0 0 1-16 0z"/>
   </g>
-  <g fill="#a3231c" fill-opacity="0.5">
-    <rect x="724" y="292" width="12" height="14"/><rect x="756" y="292" width="12" height="14"/>
-    <rect x="788" y="292" width="12" height="14"/><rect x="820" y="292" width="12" height="14"/>
+  <g fill="#a3231c" fill-opacity="0.55">
+    <rect x="549" y="362" width="14" height="14"/>
+    <rect x="581" y="362" width="14" height="14"/>
+    <rect x="613" y="362" width="14" height="14"/>
+    <rect x="645" y="362" width="14" height="14"/>
   </g>
 
   <!-- wash bottle -->
-  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M928 352v-58a12 12 0 0 1 12-12h30a12 12 0 0 1 12 12v58"/>
-    <path d="M928 352h54"/>
-    <path d="M970 282l22-26h18"/>
-    <path d="M1000 256l14-10"/>
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linejoin="round" stroke-opacity="0.95">
+    <path d="M730 340v54a8 8 0 0 0 8 8h54a8 8 0 0 0 8-8v-54"/>
+    <path d="M724 340h76"/>
+    <path d="M762 340v-18l40-20h20"/>
+    <path d="M822 302l10-5"/>
   </g>
-  <path d="M930 320h50v32h-50z" fill="#2c5b5f" fill-opacity="0.4"/>
+  <path d="M731 368h70v26a8 8 0 0 1-8 8h-54a8 8 0 0 1-8-8z" fill="#2c5b5f" fill-opacity="0.4"/>
 
-  <!-- pipette, lying -->
+  <!-- pipette, lying on the bench -->
   <g fill="none" stroke="#f4e9d3" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.9">
-    <path d="M1046 344l-46-82"/>
-    <path d="M1052 348l-46-82"/>
-    <path d="M1006 266l-8-14"/>
+    <path d="M880 396l100-44"/>
+    <path d="M884 401l100-44"/>
+    <path d="M980 352l14-8"/>
   </g>
-  <circle cx="1054" cy="352" r="9" fill="#a3231c" fill-opacity="0.6" stroke="#f4e9d3" stroke-width="1.6"/>
+  <circle cx="874" cy="398" r="8" fill="#a3231c" fill-opacity="0.55" stroke="#f4e9d3" stroke-width="1.6"/>
 
   <!-- dotted leaders + labels -->
   <g stroke="#ecb75c" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="1 6" stroke-linecap="round">
-    <path d="M292 300l-96 46"/>
-    <path d="M290 402l-88 56"/>
-    <path d="M578 300l96-76"/>
-    <path d="M790 240l-20-58"/>
-    <path d="M966 244l78-70"/>
+    <path d="M166 190l84 22"/>
+    <path d="M170 322l44 54"/>
+    <path d="M440 318v6"/>
+    <path d="M610 310v4"/>
+    <path d="M760 432v-28"/>
+    <path d="M930 432v-38"/>
   </g>
   <g fill="#b9a68c" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" letter-spacing="2.4">
-    <text x="188" y="340" text-anchor="end">BURETTE</text>
-    <text x="188" y="468" text-anchor="end">CONICAL FLASK</text>
-    <text x="682" y="218">BEAKER</text>
-    <text x="766" y="172">TUBES</text>
-    <text x="1052" y="166">WASH BOTTLE</text>
+    <text x="150" y="186" text-anchor="end">BURETTE</text>
+    <text x="150" y="318" text-anchor="end">CONICAL FLASK</text>
+    <text x="440" y="308" text-anchor="middle">BEAKER</text>
+    <text x="610" y="300" text-anchor="middle">TUBES</text>
+    <text x="760" y="446" text-anchor="middle">WASH BOTTLE</text>
+    <text x="930" y="446" text-anchor="middle">PIPETTE</text>
   </g>
 
   <!-- plate caption -->
   <g fill="#8d7f6a" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" letter-spacing="3">
-    <text x="60" y="56">PLATE I — ONE BENCH</text>
-    <text x="1140" y="56" text-anchor="end">FIG. 9</text>
+    <text x="60" y="52">PLATE I — ONE BENCH</text>
+    <text x="1140" y="52" text-anchor="end">FIG. 9</text>
   </g>
-  <path d="M60 72h1080" stroke="#f4e9d3" stroke-opacity="0.18"/>
+  <path d="M60 68h1080" stroke="#f4e9d3" stroke-opacity="0.18"/>
 </svg>
