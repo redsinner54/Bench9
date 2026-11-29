@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-label="Bench 9 — the practical, before the practical">
+  <title>Bench 9 — the practical, before the practical</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a08"/>
+      <stop offset="0.5" stop-color="#171310"/>
+      <stop offset="1" stop-color="#0d1315"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.76" cy="0.4" r="0.52">
+      <stop offset="0" stop-color="#ecb75c" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#a3231c" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ecb75c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#f4e9d3" fill-opacity="0.11"/>
+    </pattern>
+    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2.4" fill="#ecb75c"/>
+    </pattern>
+    <mask id="discFade">
+      <radialGradient id="discGrad" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#fff"/>
+        <stop offset="0.72" stop-color="#fff" stop-opacity="0.9"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </radialGradient>
+      <circle cx="985" cy="248" r="205" fill="url(#discGrad)"/>
+    </mask>
+    <mask id="titleFade">
+      <linearGradient id="tf" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#fff"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0.25"/>
+      </linearGradient>
+      <rect x="0" y="0" width="1280" height="540" fill="url(#tf)"/>
+    </mask>
+  </defs>
+
+  <rect width="1280" height="540" fill="url(#bg)"/>
+  <rect width="1280" height="540" fill="url(#dotgrid)"/>
+  <rect width="1280" height="540" fill="url(#glow)"/>
+
+  <!-- halftone disc + orbit dots -->
+  <circle cx="985" cy="248" r="205" fill="url(#halftone)" mask="url(#discFade)" opacity="0.72"/>
+  <circle cx="985" cy="248" r="232" fill="none" stroke="#ecb75c" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="1 12" stroke-linecap="round"/>
+  <circle cx="985" cy="248" r="268" fill="none" stroke="#f4e9d3" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="1 16" stroke-linecap="round"/>
+
+  <!-- corner registration marks -->
+  <g stroke="#f4e9d3" stroke-opacity="0.34" stroke-width="1.2">
+    <path d="M44 44h30M44 44v30"/>
+    <path d="M1236 44h-30M1236 44v30"/>
+    <path d="M44 496h30M44 496v-30"/>
+    <path d="M1236 496h-30M1236 496v-30"/>
+  </g>
+
+  <!-- ── apparatus, line art ── -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.92">
+    <!-- stand -->
+    <path d="M1088 128v330"/>
+    <path d="M1040 458h104" stroke-width="3"/>
+    <path d="M1052 466h80" stroke-opacity="0.45"/>
+    <!-- clamp -->
+    <path d="M1088 214h-44"/>
+    <path d="M1088 226h-44"/>
+    <!-- burette -->
+    <path d="M958 118h26v6"/>
+    <path d="M958 118v196h26V124"/>
+    <path d="M984 314v14"/>
+    <!-- stopcock -->
+    <circle cx="971" cy="338" r="11"/>
+    <path d="M971 327v-13"/>
+    <!-- tip -->
+    <path d="M966 349l5 26 5-26"/>
+  </g>
+
+  <!-- burette graduations -->
+  <g stroke="#f4e9d3" stroke-opacity="0.55" stroke-width="1.1">
+    <path d="M960 138h9"/><path d="M960 152h13"/><path d="M960 166h9"/>
+    <path d="M960 180h13"/><path d="M960 194h9"/><path d="M960 208h13"/>
+    <path d="M960 222h9"/><path d="M960 236h13"/><path d="M960 250h9"/>
+    <path d="M960 264h13"/><path d="M960 278h9"/><path d="M960 292h13"/>
+  </g>
+
+  <!-- liquid in burette -->
+  <rect x="959" y="238" width="24" height="76" fill="#ecb75c" fill-opacity="0.26"/>
+  <path d="M959 238h24" stroke="#ecb75c" stroke-width="2"/>
+
+  <!-- drops -->
+  <g fill="#ecb75c">
+    <circle cx="971" cy="392" r="2.2" opacity="0.9"/>
+    <circle cx="971" cy="408" r="2.8" opacity="0.7"/>
+    <circle cx="971" cy="426" r="3.4" opacity="0.5"/>
+  </g>
+
+  <!-- conical flask -->
+  <g fill="none" stroke="#f4e9d3" stroke-width="2.2" stroke-linejoin="round" stroke-opacity="0.95">
+    <path d="M963 432h16v16l34 74a12 12 0 0 1-11 17h-62a12 12 0 0 1-11-17l34-74z"/>
+    <path d="M969 456h4" stroke-opacity="0.5"/>
+  </g>
+  <path d="M947 500h48l10 22a10 10 0 0 1-9 15h-50a10 10 0 0 1-9-15z" fill="#ecb75c" fill-opacity="0.2"/>
+  <path d="M941 512c12-6 26-6 38 0s20 6 30 2" fill="none" stroke="#ecb75c" stroke-width="2" stroke-opacity="0.85"/>
+
+  <!-- ── type block ── -->
+  <g mask="url(#titleFade)">
+    <text x="96" y="112" fill="#ecb75c" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="15" letter-spacing="5.5">CBSE CLASS XII · CHEMISTRY 043</text>
+
+    <text x="92" y="238" fill="#f4e9d3" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="6">BENCH</text>
+
+    <text x="486" y="286" fill="#ecb75c" font-family="Georgia, 'Times New Roman', serif" font-size="168">9</text>
+
+    <!-- dotted rule -->
+    <g fill="#a89a83">
+      <circle cx="100" cy="282" r="2.4"/><circle cx="120" cy="282" r="2.4"/><circle cx="140" cy="282" r="2.4"/>
+      <circle cx="160" cy="282" r="2.4"/><circle cx="180" cy="282" r="2.4"/><circle cx="200" cy="282" r="2.4"/>
+      <circle cx="220" cy="282" r="2.4"/><circle cx="240" cy="282" r="2.4"/><circle cx="260" cy="282" r="2.4"/>
+      <circle cx="280" cy="282" r="2.4"/><circle cx="300" cy="282" r="2.4"/><circle cx="320" cy="282" r="2.4"/>
+      <circle cx="340" cy="282" r="2.4"/><circle cx="360" cy="282" r="2.4"/><circle cx="380" cy="282" r="2.4"/>
+      <circle cx="400" cy="282" r="2.4"/><circle cx="420" cy="282" r="2.4"/><circle cx="440" cy="282" r="2.4"/>
+    </g>
+
+    <text x="96" y="344" fill="#e7d6b8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="38">The practical, before the practical.</text>
+
+    <text x="98" y="392" fill="#b9a68c" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" letter-spacing="2.2">ONE BENCH · FIFTEEN DECISIONS · MORE THAN ONE WAY THROUGH</text>
+
+    <!-- play chip -->
+    <g>
+      <rect x="97" y="424" width="214" height="52" rx="4" fill="#a3231c"/>
+      <rect x="97" y="424" width="214" height="52" rx="4" fill="none" stroke="#f4e9d3" stroke-opacity="0.35"/>
+      <text x="121" y="457" fill="#f4e9d3" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="15" font-weight="bold" letter-spacing="3">PLAY THE RUN</text>
+      <path d="M286 443l10 7-10 7z" fill="#f4e9d3"/>
+    </g>
+    <g>
+      <rect x="325" y="424" width="204" height="52" rx="4" fill="none" stroke="#ecb75c" stroke-opacity="0.55"/>
+      <text x="349" y="457" fill="#ecb75c" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="14" letter-spacing="2.4">EIGHT MARKS · ONE EXAMINER</text>
+    </g>
+  </g>
+
+  <!-- footer meta -->
+  <g fill="#8d7f6a" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.6">
+    <text x="96" y="512">BENCH9 · BROWSER PLAYABLE · NO INSTALL</text>
+    <text x="1236" y="512" text-anchor="end">CHEM · 043 · PRACTICAL</text>
+  </g>
+</svg>
